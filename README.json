@@ -19,7 +19,7 @@
             "open_issues": 15,
             "owner": "bower",
             "repo": "bower",
-            "stars": 14890,
+            "stars": 14891,
             "topics": [
               "bower",
               "front-end",
@@ -45,7 +45,7 @@
             "open_issues": 33,
             "owner": "componentjs",
             "repo": "component",
-            "stars": 4513,
+            "stars": 4514,
             "topics": []
           },
           "first_seen": "2026-08-29T00:19:50.243Z"
@@ -198,7 +198,7 @@
             "open_issues": 386,
             "owner": "browserify",
             "repo": "browserify",
-            "stars": 14689,
+            "stars": 14690,
             "topics": [
               "browser",
               "bundler",
@@ -426,11 +426,11 @@
             "id": 3678731,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T21:47:49Z",
-            "open_issues": 106,
+            "last_commit": "2026-11-29T22:20:21Z",
+            "open_issues": 111,
             "owner": "webpack",
             "repo": "webpack",
-            "stars": 66020,
+            "stars": 66022,
             "topics": [
               "amd",
               "build-tool",
@@ -464,8 +464,8 @@
             "id": 99598595,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-28T03:21:06Z",
-            "open_issues": 595,
+            "last_commit": "2026-11-29T20:39:19Z",
+            "open_issues": 592,
             "owner": "parcel-bundler",
             "repo": "parcel",
             "stars": 44030,
@@ -497,11 +497,11 @@
             "id": 35640229,
             "language": "JavaScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T07:03:52Z",
-            "open_issues": 601,
+            "last_commit": "2026-11-29T09:22:58Z",
+            "open_issues": 602,
             "owner": "rollup",
             "repo": "rollup",
-            "stars": 26313,
+            "stars": 26319,
             "topics": []
           },
           "first_seen": "2026-08-29T00:19:50.243Z"
@@ -522,7 +522,7 @@
             "open_issues": 104,
             "owner": "developit",
             "repo": "microbundle",
-            "stars": 8179,
+            "stars": 8186,
             "topics": [
               "build",
               "bundle",
@@ -551,7 +551,7 @@
             "open_issues": 0,
             "owner": "brunch",
             "repo": "brunch",
-            "stars": 6753,
+            "stars": 6752,
             "topics": [
               "brunch",
               "build-automation",
@@ -611,7 +611,7 @@
             "language": "JavaScript",
             "license": "NOASSERTION",
             "last_commit": "2024-11-22T08:11:38Z",
-            "open_issues": 48,
+            "open_issues": 49,
             "owner": "mishoo",
             "repo": "UglifyJS",
             "stars": 13367,
@@ -632,7 +632,7 @@
             "language": "JavaScript",
             "license": "NOASSERTION",
             "last_commit": "2026-11-20T18:14:39Z",
-            "open_issues": 404,
+            "open_issues": 405,
             "owner": "terser",
             "repo": "terser",
             "stars": 9368,
@@ -662,10 +662,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-22T20:47:43Z",
-                "open_issues": 132,
+                "open_issues": 133,
                 "owner": "colinhacks",
                 "repo": "zod",
-                "stars": 44489,
+                "stars": 44509,
                 "topics": [
                   "runtime-validation",
                   "schema-validation",
@@ -692,7 +692,7 @@
                 "open_issues": 274,
                 "owner": "jquense",
                 "repo": "yup",
-                "stars": 23644,
+                "stars": 23643,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -713,7 +713,7 @@
                 "open_issues": 23,
                 "owner": "getify",
                 "repo": "TypL",
-                "stars": 383,
+                "stars": 384,
                 "topics": [
                   "assertion",
                   "javascript",
@@ -771,11 +771,11 @@
                     "id": 15062869,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T09:04:13Z",
-                    "open_issues": 285,
+                    "last_commit": "2026-11-29T06:00:14Z",
+                    "open_issues": 287,
                     "owner": "jestjs",
                     "repo": "jest",
-                    "stars": 45474,
+                    "stars": 45479,
                     "topics": [
                       "easy",
                       "expectation",
@@ -803,7 +803,7 @@
                     "language": "JavaScript",
                     "license": "MIT",
                     "last_commit": "2026-11-28T14:59:50Z",
-                    "open_issues": 250,
+                    "open_issues": 251,
                     "owner": "mochajs",
                     "repo": "mocha",
                     "stars": 22906,
@@ -836,8 +836,8 @@
                     "id": 26820798,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T21:05:55Z",
-                    "open_issues": 63,
+                    "last_commit": "2026-11-29T20:23:25Z",
+                    "open_issues": 59,
                     "owner": "avajs",
                     "repo": "ava",
                     "stars": 20822,
@@ -965,7 +965,7 @@
                     "language": "JavaScript",
                     "license": "MIT",
                     "last_commit": "2026-11-18T23:14:06Z",
-                    "open_issues": 19,
+                    "open_issues": 20,
                     "owner": "tape-testing",
                     "repo": "tape",
                     "stars": 5800,
@@ -1063,7 +1063,7 @@
                     "open_issues": 87,
                     "owner": "testing-library",
                     "repo": "react-testing-library",
-                    "stars": 19688,
+                    "stars": 19689,
                     "topics": [
                       "javascript",
                       "reactjs",
@@ -1088,7 +1088,7 @@
                     "open_issues": 3,
                     "owner": "forwardemail",
                     "repo": "supertest",
-                    "stars": 14417,
+                    "stars": 14418,
                     "topics": [
                       "assertions",
                       "node",
@@ -1283,7 +1283,7 @@
                     "open_issues": 399,
                     "owner": "gotwarlost",
                     "repo": "istanbul",
-                    "stars": 8645,
+                    "stars": 8646,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:19:50.243Z"
@@ -1354,10 +1354,10 @@
                     "language": "TypeScript",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T09:20:10Z",
-                    "open_issues": 64,
+                    "open_issues": 69,
                     "owner": "microsoft",
                     "repo": "playwright",
-                    "stars": 101253,
+                    "stars": 101332,
                     "topics": [
                       "automation",
                       "chrome",
@@ -1390,11 +1390,11 @@
                     "id": 90796663,
                     "language": "TypeScript",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-26T20:26:46Z",
-                    "open_issues": 194,
+                    "last_commit": "2026-11-29T03:03:47Z",
+                    "open_issues": 201,
                     "owner": "puppeteer",
                     "repo": "puppeteer",
-                    "stars": 95913,
+                    "stars": 95918,
                     "topics": [
                       "automation",
                       "chrome",
@@ -1425,7 +1425,7 @@
                     "open_issues": 14,
                     "owner": "ariya",
                     "repo": "phantomjs",
-                    "stars": 29405,
+                    "stars": 29404,
                     "topics": [
                       "automation",
                       "headless",
@@ -1447,11 +1447,11 @@
                     "id": 1308631234,
                     "language": "TypeScript",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T22:18:20Z",
-                    "open_issues": 147,
+                    "last_commit": "2026-11-29T21:22:41Z",
+                    "open_issues": 172,
                     "owner": "e2e-inc",
                     "repo": "e2e",
-                    "stars": 14481,
+                    "stars": 14494,
                     "topics": [
                       "agentic-testing",
                       "ai-testing",
@@ -1489,7 +1489,7 @@
                     "open_issues": 337,
                     "owner": "nightwatchjs",
                     "repo": "nightwatch",
-                    "stars": 11951,
+                    "stars": 11952,
                     "topics": [
                       "automated-testing",
                       "chromedriver",
@@ -1525,7 +1525,7 @@
                     "open_issues": 400,
                     "owner": "karma-runner",
                     "repo": "karma",
-                    "stars": 11948,
+                    "stars": 11950,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:19:50.243Z"
@@ -1542,11 +1542,11 @@
                     "id": 2296970,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T10:50:14Z",
-                    "open_issues": 294,
+                    "last_commit": "2026-11-29T12:04:47Z",
+                    "open_issues": 291,
                     "owner": "webdriverio",
                     "repo": "webdriverio",
-                    "stars": 9885,
+                    "stars": 9887,
                     "topics": [
                       "automation",
                       "cucumber",
@@ -1742,10 +1742,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T15:00:59Z",
-                "open_issues": 1508,
+                "open_issues": 1512,
                 "owner": "prettier",
                 "repo": "prettier",
-                "stars": 52471,
+                "stars": 52478,
                 "topics": [
                   "angular",
                   "ast",
@@ -1782,7 +1782,7 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-03-19T23:03:16Z",
-                "open_issues": 111,
+                "open_issues": 112,
                 "owner": "typicode",
                 "repo": "husky",
                 "stars": 35405,
@@ -1839,11 +1839,11 @@
                 "id": 11061773,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T18:25:24Z",
-                "open_issues": 161,
+                "last_commit": "2026-11-29T16:03:40Z",
+                "open_issues": 164,
                 "owner": "eslint",
                 "repo": "eslint",
-                "stars": 27658,
+                "stars": 27662,
                 "topics": [
                   "ecmascript",
                   "eslint",
@@ -1891,7 +1891,7 @@
                 "open_issues": 458,
                 "owner": "beautifier",
                 "repo": "js-beautify",
-                "stars": 9018,
+                "stars": 9019,
                 "topics": [
                   "css",
                   "hacktoberfest",
@@ -1915,11 +1915,11 @@
                 "id": 1184090452,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-28T22:17:58Z",
-                "open_issues": 42,
+                "last_commit": "2026-11-29T22:05:59Z",
+                "open_issues": 50,
                 "owner": "fallow-rs",
                 "repo": "fallow",
-                "stars": 5424,
+                "stars": 5430,
                 "topics": [
                   "architecture",
                   "circular-dependencies",
@@ -1980,7 +1980,7 @@
                 "language": "JavaScript",
                 "license": "Unlicense",
                 "last_commit": "2026-11-26T16:31:15Z",
-                "open_issues": 3,
+                "open_issues": 4,
                 "owner": "jslint-org",
                 "repo": "jslint",
                 "stars": 3658,
@@ -2084,7 +2084,7 @@
                 "open_issues": 2,
                 "owner": "jayu",
                 "repo": "rev-dep",
-                "stars": 270,
+                "stars": 271,
                 "topics": [
                   "circular-dependency-detection",
                   "dead-files",
@@ -2154,7 +2154,7 @@
                 "open_issues": 641,
                 "owner": "vuejs",
                 "repo": "vue",
-                "stars": 212490,
+                "stars": 212565,
                 "topics": [
                   "framework",
                   "frontend",
@@ -2176,11 +2176,11 @@
                 "id": 29028775,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T06:30:35Z",
+                "last_commit": "2026-11-29T18:16:36Z",
                 "open_issues": 1503,
                 "owner": "react",
                 "repo": "react-native",
-                "stars": 127018,
+                "stars": 127027,
                 "topics": [
                   "android",
                   "app-framework",
@@ -2207,10 +2207,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-25T18:43:02Z",
-                "open_issues": 978,
+                "open_issues": 983,
                 "owner": "angular",
                 "repo": "angular",
-                "stars": 101505,
+                "stars": 101605,
                 "topics": [
                   "angular",
                   "javascript",
@@ -2235,11 +2235,11 @@
                 "id": 74293321,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T22:00:55Z",
-                "open_issues": 1070,
+                "last_commit": "2026-11-29T15:26:18Z",
+                "open_issues": 1072,
                 "owner": "sveltejs",
                 "repo": "svelte",
-                "stars": 89865,
+                "stars": 89981,
                 "topics": [
                   "compiler",
                   "template",
@@ -2264,7 +2264,7 @@
                 "open_issues": 461,
                 "owner": "angular",
                 "repo": "angular.js",
-                "stars": 58415,
+                "stars": 58414,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -2281,7 +2281,7 @@
                 "id": 3214406,
                 "language": "JavaScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T10:28:44Z",
+                "last_commit": "2026-11-29T08:45:15Z",
                 "open_issues": 436,
                 "owner": "meteor",
                 "repo": "meteor",
@@ -2316,11 +2316,11 @@
                 "id": 42283287,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T05:34:30Z",
-                "open_issues": 45,
+                "last_commit": "2026-11-29T19:28:35Z",
+                "open_issues": 47,
                 "owner": "preactjs",
                 "repo": "preact",
-                "stars": 39029,
+                "stars": 39033,
                 "topics": [
                   "components",
                   "dom",
@@ -2346,10 +2346,10 @@
                 "language": "HTML",
                 "license": "MIT",
                 "last_commit": "2026-11-04T00:45:57Z",
-                "open_issues": 37,
+                "open_issues": 38,
                 "owner": "alpinejs",
                 "repo": "alpine",
-                "stars": 32048,
+                "stars": 32050,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -2370,7 +2370,7 @@
                 "open_issues": 64,
                 "owner": "jashkenas",
                 "repo": "backbone",
-                "stars": 28075,
+                "stars": 28074,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -2387,11 +2387,11 @@
                 "id": 50146229,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T16:30:08Z",
-                "open_issues": 29,
+                "last_commit": "2026-11-29T00:00:45Z",
+                "open_issues": 22,
                 "owner": "GrapesJS",
                 "repo": "grapesjs",
-                "stars": 26441,
+                "stars": 26444,
                 "topics": [
                   "drag-and-drop",
                   "framework",
@@ -2425,7 +2425,7 @@
                 "open_issues": 327,
                 "owner": "NativeScript",
                 "repo": "NativeScript",
-                "stars": 25708,
+                "stars": 25707,
                 "topics": [
                   "android",
                   "angular",
@@ -2462,11 +2462,11 @@
                 "id": 1801829,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T07:21:47Z",
-                "open_issues": 293,
+                "last_commit": "2026-11-29T13:40:40Z",
+                "open_issues": 292,
                 "owner": "emberjs",
                 "repo": "ember.js",
-                "stars": 22567,
+                "stars": 22566,
                 "topics": [
                   "ember",
                   "hacktoberfest",
@@ -2489,7 +2489,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T09:29:05Z",
-                "open_issues": 8,
+                "open_issues": 7,
                 "owner": "adonisjs",
                 "repo": "core",
                 "stars": 19197,
@@ -2522,7 +2522,7 @@
                 "open_issues": 15,
                 "owner": "hyperapp",
                 "repo": "hyperapp",
-                "stars": 19185,
+                "stars": 19184,
                 "topics": [
                   "framework",
                   "javascript",
@@ -2617,7 +2617,7 @@
                 "open_issues": 130,
                 "owner": "feathersjs",
                 "repo": "feathers",
-                "stars": 15260,
+                "stars": 15259,
                 "topics": [
                   "browser",
                   "feathers",
@@ -2682,7 +2682,7 @@
                 "open_issues": 28,
                 "owner": "MithrilJS",
                 "repo": "mithril.js",
-                "stars": 14517,
+                "stars": 14516,
                 "topics": [
                   "framework",
                   "javascript",
@@ -2708,10 +2708,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T09:34:29Z",
-                "open_issues": 330,
+                "open_issues": 331,
                 "owner": "RaspberryPiFoundation",
                 "repo": "blockly",
-                "stars": 13624,
+                "stars": 13625,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -2728,11 +2728,11 @@
                 "id": 83434501,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-22T01:37:42Z",
-                "open_issues": 10,
+                "last_commit": "2026-11-29T01:38:10Z",
+                "open_issues": 9,
                 "owner": "retejs",
                 "repo": "rete",
-                "stars": 12325,
+                "stars": 12326,
                 "topics": [
                   "dataflow-programming",
                   "flow-based-programming",
@@ -2760,7 +2760,7 @@
                 "open_issues": 353,
                 "owner": "knockout",
                 "repo": "knockout",
-                "stars": 10566,
+                "stars": 10567,
                 "topics": [
                   "data-binding",
                   "javascript",
@@ -2786,7 +2786,7 @@
                 "open_issues": 150,
                 "owner": "jagenjo",
                 "repo": "litegraph.js",
-                "stars": 8194,
+                "stars": 8195,
                 "topics": [
                   "blueprints",
                   "canvas2d",
@@ -2818,7 +2818,7 @@
                 "id": 2965621,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T12:22:20Z",
+                "last_commit": "2026-11-29T22:04:50Z",
                 "open_issues": 2,
                 "owner": "marionettejs",
                 "repo": "marionette",
@@ -2855,7 +2855,7 @@
                 "open_issues": 274,
                 "owner": "jerosoler",
                 "repo": "Drawflow",
-                "stars": 6177,
+                "stars": 6179,
                 "topics": [
                   "dataflow",
                   "dataflow-programming",
@@ -2971,8 +2971,8 @@
                 "id": 108873775,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T18:48:06Z",
-                "open_issues": 37,
+                "last_commit": "2026-11-29T21:51:10Z",
+                "open_issues": 33,
                 "owner": "remult",
                 "repo": "remult",
                 "stars": 3219,
@@ -3389,11 +3389,11 @@
                 "id": 43441403,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T10:37:33Z",
-                "open_issues": 574,
+                "last_commit": "2026-11-29T22:10:21Z",
+                "open_issues": 579,
                 "owner": "strapi",
                 "repo": "strapi",
-                "stars": 73584,
+                "stars": 73595,
                 "topics": [
                   "api",
                   "cms",
@@ -3430,11 +3430,11 @@
                 "id": 9852918,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T20:21:09Z",
-                "open_issues": 279,
+                "last_commit": "2026-11-29T21:00:44Z",
+                "open_issues": 282,
                 "owner": "TryGhost",
                 "repo": "Ghost",
-                "stars": 55950,
+                "stars": 55954,
                 "topics": [
                   "blogging",
                   "cms",
@@ -3464,7 +3464,7 @@
                 "open_issues": 96,
                 "owner": "reactioncommerce",
                 "repo": "reaction",
-                "stars": 12395,
+                "stars": 12394,
                 "topics": [
                   "cart",
                   "commerce",
@@ -3750,7 +3750,7 @@
                 "open_issues": 127,
                 "owner": "handlebars-lang",
                 "repo": "handlebars.js",
-                "stars": 18696,
+                "stars": 18698,
                 "topics": [
                   "handlebars",
                   "mustache",
@@ -3796,7 +3796,7 @@
                 "open_issues": 20,
                 "owner": "marko-js",
                 "repo": "marko",
-                "stars": 14478,
+                "stars": 14479,
                 "topics": [
                   "client-side-rendering",
                   "dom",
@@ -4022,11 +4022,11 @@
                 "id": 576201,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T20:09:24Z",
-                "open_issues": 401,
+                "last_commit": "2026-11-29T18:50:04Z",
+                "open_issues": 406,
                 "owner": "mrdoob",
                 "repo": "three.js",
-                "stars": 119650,
+                "stars": 119764,
                 "topics": [
                   "3d",
                   "augmented-reality",
@@ -4060,7 +4060,7 @@
                 "open_issues": 26,
                 "owner": "d3",
                 "repo": "d3",
-                "stars": 114040,
+                "stars": 114048,
                 "topics": [
                   "chart",
                   "charts",
@@ -4084,11 +4084,11 @@
                 "id": 8843683,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T21:29:51Z",
-                "open_issues": 512,
+                "last_commit": "2026-11-29T16:47:58Z",
+                "open_issues": 500,
                 "owner": "chartjs",
                 "repo": "Chart.js",
-                "stars": 67832,
+                "stars": 67835,
                 "topics": [
                   "canvas",
                   "chart",
@@ -4113,10 +4113,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T18:39:25Z",
-                "open_issues": 1472,
+                "open_issues": 1470,
                 "owner": "apache",
                 "repo": "echarts",
-                "stars": 67819,
+                "stars": 67831,
                 "topics": [
                   "apache",
                   "canvas",
@@ -4143,8 +4143,8 @@
                 "id": 712530,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-24T20:22:35Z",
-                "open_issues": 466,
+                "last_commit": "2026-11-29T11:49:08Z",
+                "open_issues": 465,
                 "owner": "fabricjs",
                 "repo": "fabric.js",
                 "stars": 31572,
@@ -4164,11 +4164,11 @@
                 "id": 40345658,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T21:14:59Z",
-                "open_issues": 466,
+                "last_commit": "2026-11-29T20:33:05Z",
+                "open_issues": 465,
                 "owner": "recharts",
                 "repo": "recharts",
-                "stars": 27781,
+                "stars": 27792,
                 "topics": [
                   "chart",
                   "charting-library",
@@ -4197,10 +4197,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T11:22:53Z",
-                "open_issues": 32,
+                "open_issues": 40,
                 "owner": "BabylonJS",
                 "repo": "Babylon.js",
-                "stars": 26513,
+                "stars": 26536,
                 "topics": [
                   "3d",
                   "babylon",
@@ -4230,11 +4230,11 @@
                 "id": 1338813,
                 "language": "JavaScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T11:04:18Z",
-                "open_issues": 5,
+                "last_commit": "2026-11-29T22:21:40Z",
+                "open_issues": 6,
                 "owner": "paperjs",
                 "repo": "paper.js",
-                "stars": 15217,
+                "stars": 15219,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -4255,7 +4255,7 @@
                 "open_issues": 1,
                 "owner": "frappe",
                 "repo": "charts",
-                "stars": 15103,
+                "stars": 15105,
                 "topics": [
                   "chart",
                   "graph",
@@ -4313,7 +4313,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-23T01:46:49Z",
-                "open_issues": 342,
+                "open_issues": 343,
                 "owner": "antvis",
                 "repo": "G6",
                 "stars": 12407,
@@ -4348,7 +4348,7 @@
                 "open_issues": 2,
                 "owner": "jacomyal",
                 "repo": "sigma.js",
-                "stars": 12256,
+                "stars": 12260,
                 "topics": [
                   "data-visualization",
                   "graph",
@@ -4377,7 +4377,7 @@
                 "open_issues": 4,
                 "owner": "svgdotjs",
                 "repo": "svg.js",
-                "stars": 11966,
+                "stars": 11969,
                 "topics": [
                   "animation",
                   "javascript",
@@ -4453,7 +4453,7 @@
                 "open_issues": 12,
                 "owner": "qrohlf",
                 "repo": "trianglify",
-                "stars": 10087,
+                "stars": 10086,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -4503,7 +4503,7 @@
                 "open_issues": 33,
                 "owner": "jonobr1",
                 "repo": "two.js",
-                "stars": 8813,
+                "stars": 8828,
                 "topics": [
                   "2d",
                   "animation",
@@ -4564,7 +4564,7 @@
                 "open_issues": 131,
                 "owner": "metricsgraphics",
                 "repo": "metrics-graphics",
-                "stars": 7387,
+                "stars": 7388,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -4606,7 +4606,7 @@
                 "open_issues": 31,
                 "owner": "antvis",
                 "repo": "Infographic",
-                "stars": 7188,
+                "stars": 7190,
                 "topics": [
                   "ai",
                   "antv",
@@ -4740,7 +4740,7 @@
                 "open_issues": 81,
                 "owner": "frappe",
                 "repo": "gantt",
-                "stars": 6163,
+                "stars": 6164,
                 "topics": [
                   "frappe-gantt",
                   "gantt",
@@ -4767,7 +4767,7 @@
                 "open_issues": 630,
                 "owner": "flot",
                 "repo": "flot",
-                "stars": 5899,
+                "stars": 5898,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -4788,7 +4788,7 @@
                 "open_issues": 73,
                 "owner": "clientIO",
                 "repo": "joint",
-                "stars": 5402,
+                "stars": 5403,
                 "topics": [
                   "charts",
                   "diagramming",
@@ -4823,7 +4823,7 @@
                 "open_issues": 69,
                 "owner": "epochjs",
                 "repo": "epoch",
-                "stars": 4930,
+                "stars": 4931,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -4890,7 +4890,7 @@
                 "open_issues": 0,
                 "owner": "jasondavies",
                 "repo": "d3-cloud",
-                "stars": 3950,
+                "stars": 3951,
                 "topics": [
                   "d3",
                   "layout-algorithm",
@@ -5256,7 +5256,7 @@
                 "open_issues": 22,
                 "owner": "handsontable",
                 "repo": "handsontable",
-                "stars": 22082,
+                "stars": 22080,
                 "topics": [
                   "angular-datagrid",
                   "angular-table",
@@ -5297,7 +5297,7 @@
                 "open_issues": 685,
                 "owner": "dream-num",
                 "repo": "Luckysheet",
-                "stars": 16620,
+                "stars": 16621,
                 "topics": [
                   "canvas",
                   "chart",
@@ -5334,7 +5334,7 @@
                 "open_issues": 156,
                 "owner": "jspreadsheet",
                 "repo": "ce",
-                "stars": 7246,
+                "stars": 7248,
                 "topics": [
                   "data-grid",
                   "datagrid",
@@ -5366,11 +5366,11 @@
                 "id": 261298767,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T19:28:23Z",
-                "open_issues": 11,
+                "last_commit": "2026-11-29T21:50:11Z",
+                "open_issues": 15,
                 "owner": "revolist",
                 "repo": "revogrid",
-                "stars": 3467,
+                "stars": 3468,
                 "topics": [
                   "angular",
                   "angular-datagrid",
@@ -5451,7 +5451,7 @@
                 "open_issues": 663,
                 "owner": "slab",
                 "repo": "quill",
-                "stars": 47382,
+                "stars": 47380,
                 "topics": [
                   "editor",
                   "quill",
@@ -5498,7 +5498,7 @@
                 "open_issues": 144,
                 "owner": "ajaxorg",
                 "repo": "ace",
-                "stars": 27137,
+                "stars": 27135,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -5540,7 +5540,7 @@
                 "open_issues": 200,
                 "owner": "basecamp",
                 "repo": "trix",
-                "stars": 20014,
+                "stars": 20016,
                 "topics": [
                   "custom-elements",
                   "editor",
@@ -5938,7 +5938,7 @@
                 "open_issues": 7,
                 "owner": "ckeditor",
                 "repo": "ckeditor4-releases",
-                "stars": 518,
+                "stars": 517,
                 "topics": [
                   "ckeditor",
                   "ckeditor4",
@@ -6095,7 +6095,7 @@
                 "open_issues": 19,
                 "owner": "tj",
                 "repo": "dox",
-                "stars": 2148,
+                "stars": 2146,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -6203,11 +6203,11 @@
                 "id": 1663468,
                 "language": "JavaScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T16:09:22Z",
-                "open_issues": 463,
+                "last_commit": "2026-11-29T19:49:49Z",
+                "open_issues": 458,
                 "owner": "mozilla",
                 "repo": "pdf.js",
-                "stars": 54207,
+                "stars": 54205,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -6228,7 +6228,7 @@
                 "open_issues": 117,
                 "owner": "parallax",
                 "repo": "jsPDF",
-                "stars": 31321,
+                "stars": 31318,
                 "topics": [
                   "hacktoberfest"
                 ]
@@ -6306,11 +6306,11 @@
                 "id": 1242251592,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T12:58:18Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-29T19:20:58Z",
+                "open_issues": 3,
                 "owner": "flyfish-dev",
                 "repo": "file-viewer",
-                "stars": 3110,
+                "stars": 3126,
                 "topics": [
                   "3d-viewer",
                   "cad-viewer",
@@ -6377,10 +6377,10 @@
                 "language": "JavaScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-10-01T23:04:09Z",
-                "open_issues": 129,
+                "open_issues": 130,
                 "owner": "lodash",
                 "repo": "lodash",
-                "stars": 61298,
+                "stars": 61318,
                 "topics": [
                   "javascript",
                   "lodash",
@@ -6406,7 +6406,7 @@
                 "open_issues": 53,
                 "owner": "jashkenas",
                 "repo": "underscore",
-                "stars": 27292,
+                "stars": 27290,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -6427,7 +6427,7 @@
                 "open_issues": 182,
                 "owner": "ramda",
                 "repo": "ramda",
-                "stars": 24056,
+                "stars": 24054,
                 "topics": [
                   "javascript",
                   "ramda"
@@ -6671,7 +6671,7 @@
                 "open_issues": 205,
                 "owner": "ReactiveX",
                 "repo": "rxjs",
-                "stars": 31719,
+                "stars": 31721,
                 "topics": [
                   "javascript",
                   "rxjs"
@@ -6695,7 +6695,7 @@
                 "open_issues": 17,
                 "owner": "mobxjs",
                 "repo": "mobx",
-                "stars": 28213,
+                "stars": 28214,
                 "topics": [
                   "javascript",
                   "mobx",
@@ -6863,7 +6863,7 @@
                 "open_issues": 159,
                 "owner": "immutable-js",
                 "repo": "immutable-js",
-                "stars": 33015,
+                "stars": 33014,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -7032,7 +7032,7 @@
                 "open_issues": 1477,
                 "owner": "iamkun",
                 "repo": "dayjs",
-                "stars": 48641,
+                "stars": 48640,
                 "topics": [
                   "date",
                   "date-formatting",
@@ -7057,10 +7057,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-10-08T16:26:56Z",
-                "open_issues": 74,
+                "open_issues": 75,
                 "owner": "moment",
                 "repo": "moment",
-                "stars": 47867,
+                "stars": 47866,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -7078,7 +7078,7 @@
                 "language": "TypeScript",
                 "license": null,
                 "last_commit": "2026-10-26T04:11:52Z",
-                "open_issues": 1154,
+                "open_issues": 1162,
                 "owner": "date-fns",
                 "repo": "date-fns",
                 "stars": 36659,
@@ -7108,7 +7108,7 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-08-09T12:44:46Z",
-                "open_issues": 227,
+                "open_issues": 229,
                 "owner": "moment",
                 "repo": "luxon",
                 "stars": 16459,
@@ -7138,7 +7138,7 @@
                 "open_issues": 45,
                 "owner": "vercel",
                 "repo": "ms",
-                "stars": 5566,
+                "stars": 5567,
                 "topics": [
                   "conversion",
                   "milliseconds",
@@ -7163,7 +7163,7 @@
                 "open_issues": 12,
                 "owner": "hustcc",
                 "repo": "timeago.js",
-                "stars": 5367,
+                "stars": 5366,
                 "topics": [
                   "date-format",
                   "datetime",
@@ -7189,7 +7189,7 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-10-29T10:26:13Z",
-                "open_issues": 50,
+                "open_issues": 49,
                 "owner": "moment",
                 "repo": "moment-timezone",
                 "stars": 3880,
@@ -7428,7 +7428,7 @@
                 "open_issues": 26,
                 "owner": "mathiasbynens",
                 "repo": "he",
-                "stars": 3617,
+                "stars": 3616,
                 "topics": [
                   "decode",
                   "decoder",
@@ -7920,7 +7920,7 @@
                 "open_issues": 251,
                 "owner": "localForage",
                 "repo": "localForage",
-                "stars": 25798,
+                "stars": 25799,
                 "topics": [
                   "indexeddb",
                   "javascript",
@@ -7949,7 +7949,7 @@
                 "open_issues": 16,
                 "owner": "js-cookie",
                 "repo": "js-cookie",
-                "stars": 22560,
+                "stars": 22558,
                 "topics": [
                   "cookie",
                   "javascript"
@@ -7997,10 +7997,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T06:33:34Z",
-                "open_issues": 594,
+                "open_issues": 595,
                 "owner": "dexie",
                 "repo": "Dexie.js",
-                "stars": 14692,
+                "stars": 14693,
                 "topics": [
                   "database",
                   "indexeddb",
@@ -8078,7 +8078,7 @@
                 "open_issues": 0,
                 "owner": "carhartl",
                 "repo": "jquery-cookie",
-                "stars": 8471,
+                "stars": 8468,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -8188,7 +8188,7 @@
                 "open_issues": 23,
                 "owner": "Wisembly",
                 "repo": "basil.js",
-                "stars": 1966,
+                "stars": 1967,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -8272,7 +8272,7 @@
                 "open_issues": 4,
                 "owner": "datawan-labs",
                 "repo": "pg",
-                "stars": 799,
+                "stars": 800,
                 "topics": [
                   "database",
                   "postgresql",
@@ -8454,7 +8454,7 @@
                 "open_issues": 79,
                 "owner": "gka",
                 "repo": "chroma.js",
-                "stars": 10607,
+                "stars": 10608,
                 "topics": [
                   "chroma",
                   "color-conversion",
@@ -8592,7 +8592,7 @@
                 "open_issues": 20,
                 "owner": "Fooidge",
                 "repo": "PleaseJS",
-                "stars": 2259,
+                "stars": 2260,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -8975,7 +8975,7 @@
                 "open_issues": 125,
                 "owner": "visionmedia",
                 "repo": "page.js",
-                "stars": 7666,
+                "stars": 7664,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -9410,7 +9410,7 @@
                 "open_issues": 5,
                 "owner": "pazguille",
                 "repo": "voix",
-                "stars": 579,
+                "stars": 578,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -9438,7 +9438,7 @@
                 "open_issues": 143,
                 "owner": "axios",
                 "repo": "axios",
-                "stars": 109389,
+                "stars": 109420,
                 "topics": [
                   "hacktoberfest",
                   "http-client",
@@ -9465,7 +9465,7 @@
                 "open_issues": 139,
                 "owner": "TanStack",
                 "repo": "query",
-                "stars": 50694,
+                "stars": 50715,
                 "topics": [
                   "async",
                   "cache",
@@ -9503,7 +9503,7 @@
                 "open_issues": 268,
                 "owner": "vercel",
                 "repo": "swr",
-                "stars": 32496,
+                "stars": 32498,
                 "topics": [
                   "cache",
                   "data",
@@ -9538,7 +9538,7 @@
                 "open_issues": 14,
                 "owner": "elbywan",
                 "repo": "wretch",
-                "stars": 5179,
+                "stars": 5178,
                 "topics": [
                   "ajax",
                   "fetch",
@@ -9654,7 +9654,7 @@
                 "open_issues": 1,
                 "owner": "BetterTyped",
                 "repo": "hyper-fetch",
-                "stars": 1341,
+                "stars": 1342,
                 "topics": [
                   "api-client",
                   "axios",
@@ -9696,7 +9696,7 @@
                 "open_issues": 5,
                 "owner": "DamianOsipiuk",
                 "repo": "vue-query",
-                "stars": 1109,
+                "stars": 1110,
                 "topics": [
                   "async",
                   "cache",
@@ -9976,7 +9976,7 @@
                 "open_issues": 76,
                 "owner": "karpathy",
                 "repo": "convnetjs",
-                "stars": 11224,
+                "stars": 11223,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -10192,8 +10192,8 @@
                 "id": 1673025,
                 "language": "JavaScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-22T18:27:52Z",
-                "open_issues": 72,
+                "last_commit": "2026-11-28T23:43:14Z",
+                "open_issues": 70,
                 "owner": "bowser-js",
                 "repo": "bowser",
                 "stars": 5766,
@@ -10235,7 +10235,7 @@
                 "open_issues": 20,
                 "owner": "os-js",
                 "repo": "OS.js",
-                "stars": 7087,
+                "stars": 7086,
                 "topics": [
                   "cloud-platform",
                   "desktop",
@@ -10286,8 +10286,8 @@
                 "id": 282416261,
                 "language": "Rust",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T21:49:48Z",
-                "open_issues": 226,
+                "last_commit": "2026-11-29T18:42:39Z",
+                "open_issues": 205,
                 "owner": "bencherdev",
                 "repo": "bencher",
                 "stars": 938,
@@ -10381,7 +10381,7 @@
                 "open_issues": 125,
                 "owner": "GoogleChromeLabs",
                 "repo": "comlink",
-                "stars": 12816,
+                "stars": 12817,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -10402,7 +10402,7 @@
                 "open_issues": 15,
                 "owner": "developit",
                 "repo": "greenlet",
-                "stars": 4679,
+                "stars": 4678,
                 "topics": [
                   "thread",
                   "web-worker",
@@ -10429,7 +10429,7 @@
                 "open_issues": 18,
                 "owner": "developit",
                 "repo": "workerize",
-                "stars": 4364,
+                "stars": 4363,
                 "topics": [
                   "threading",
                   "web-worker",
@@ -10611,7 +10611,7 @@
                 "open_issues": 139,
                 "owner": "highlightjs",
                 "repo": "highlight.js",
-                "stars": 25021,
+                "stars": 25024,
                 "topics": [
                   "highlighting",
                   "javascript",
@@ -10638,7 +10638,7 @@
                 "open_issues": 117,
                 "owner": "shikijs",
                 "repo": "shiki",
-                "stars": 13956,
+                "stars": 13959,
                 "topics": [
                   "markdown",
                   "shiki",
@@ -10661,10 +10661,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-11-19T15:25:38Z",
-                "open_issues": 470,
+                "open_issues": 471,
                 "owner": "PrismJS",
                 "repo": "prism",
-                "stars": 13083,
+                "stars": 13085,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -10725,7 +10725,7 @@
                 "open_issues": 11,
                 "owner": "tobiasahlin",
                 "repo": "SpinKit",
-                "stars": 19306,
+                "stars": 19308,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -10746,7 +10746,7 @@
                 "open_issues": 54,
                 "owner": "CodeByZach",
                 "repo": "pace",
-                "stars": 15579,
+                "stars": 15580,
                 "topics": [
                   "loading-animation",
                   "loading-bar",
@@ -10862,7 +10862,7 @@
                 "open_issues": 14,
                 "owner": "jacoborus",
                 "repo": "nanobar",
-                "stars": 2803,
+                "stars": 2801,
                 "topics": [
                   "minimalist",
                   "progressbar"
@@ -10949,7 +10949,7 @@
                 "open_issues": 3,
                 "owner": "buunguyen",
                 "repo": "topbar",
-                "stars": 472,
+                "stars": 473,
                 "topics": [
                   "progress",
                   "progress-bar",
@@ -11007,10 +11007,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-09-11T10:17:07Z",
-                "open_issues": 576,
+                "open_issues": 577,
                 "owner": "validatorjs",
                 "repo": "validator.js",
-                "stars": 23735,
+                "stars": 23736,
                 "topics": [
                   "hacktoberfest",
                   "input",
@@ -11039,7 +11039,7 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-10-26T14:39:21Z",
-                "open_issues": 41,
+                "open_issues": 40,
                 "owner": "jquery-validation",
                 "repo": "jquery-validation",
                 "stars": 10313,
@@ -11106,8 +11106,8 @@
                 "id": 224295067,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T06:44:40Z",
-                "open_issues": 75,
+                "last_commit": "2026-11-29T09:50:01Z",
+                "open_issues": 76,
                 "owner": "ealush",
                 "repo": "vest",
                 "stars": 2667,
@@ -11248,7 +11248,7 @@
                 "open_issues": 235,
                 "owner": "ccampbell",
                 "repo": "mousetrap",
-                "stars": 11770,
+                "stars": 11769,
                 "topics": [
                   "javascript",
                   "keyboard",
@@ -11295,7 +11295,7 @@
                 "open_issues": 35,
                 "owner": "dmauro",
                 "repo": "Keypress",
-                "stars": 3148,
+                "stars": 3147,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -11395,7 +11395,7 @@
                 "open_issues": 1,
                 "owner": "nilbuild",
                 "repo": "driver.js",
-                "stars": 27312,
+                "stars": 27317,
                 "topics": [
                   "feature-introductions",
                   "overlay",
@@ -11427,7 +11427,7 @@
                 "open_issues": 41,
                 "owner": "usablica",
                 "repo": "intro.js",
-                "stars": 23464,
+                "stars": 23465,
                 "topics": [
                   "cdn",
                   "guide",
@@ -11457,7 +11457,7 @@
                 "open_issues": 22,
                 "owner": "shipshapecode",
                 "repo": "shepherd",
-                "stars": 13844,
+                "stars": 13843,
                 "topics": [
                   "accessibility",
                   "guided-tour",
@@ -11600,11 +11600,11 @@
                 "id": 400215964,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T11:25:14Z",
-                "open_issues": 114,
+                "last_commit": "2026-11-29T18:14:33Z",
+                "open_issues": 97,
                 "owner": "novuhq",
                 "repo": "novu",
-                "stars": 40434,
+                "stars": 40438,
                 "topics": [
                   "agents",
                   "communication",
@@ -11641,7 +11641,7 @@
                 "open_issues": 159,
                 "owner": "CodeSeven",
                 "repo": "toastr",
-                "stars": 12078,
+                "stars": 12079,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -11873,7 +11873,7 @@
                 "open_issues": 932,
                 "owner": "hakimel",
                 "repo": "reveal.js",
-                "stars": 72643,
+                "stars": 72647,
                 "topics": [
                   "presentations",
                   "slides",
@@ -11898,7 +11898,7 @@
                 "open_issues": 227,
                 "owner": "nolimits4web",
                 "repo": "swiper",
-                "stars": 41906,
+                "stars": 41908,
                 "topics": [
                   "carousel",
                   "gallery",
@@ -11928,7 +11928,7 @@
                 "open_issues": 61,
                 "owner": "impress",
                 "repo": "impress.js",
-                "stars": 38151,
+                "stars": 38153,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -11949,7 +11949,7 @@
                 "open_issues": 1268,
                 "owner": "kenwheeler",
                 "repo": "slick",
-                "stars": 28519,
+                "stars": 28520,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -11970,7 +11970,7 @@
                 "open_issues": 175,
                 "owner": "dimsemenov",
                 "repo": "PhotoSwipe",
-                "stars": 25310,
+                "stars": 25309,
                 "topics": [
                   "gallery",
                   "image",
@@ -11996,7 +11996,7 @@
                 "open_issues": 35,
                 "owner": "davidjerleke",
                 "repo": "embla-carousel",
-                "stars": 8498,
+                "stars": 8508,
                 "topics": [
                   "carousel",
                   "carousel-component",
@@ -12086,7 +12086,7 @@
                 "open_issues": 0,
                 "owner": "woocommerce",
                 "repo": "FlexSlider",
-                "stars": 4843,
+                "stars": 4842,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -12107,7 +12107,7 @@
                 "open_issues": 6,
                 "owner": "bespokejs",
                 "repo": "bespoke",
-                "stars": 4790,
+                "stars": 4789,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -12315,7 +12315,7 @@
                 "open_issues": 52,
                 "owner": "leongersen",
                 "repo": "noUiSlider",
-                "stars": 5791,
+                "stars": 5790,
                 "topics": [
                   "accessibility",
                   "component",
@@ -12378,7 +12378,7 @@
                 "open_issues": 76,
                 "owner": "andreruffert",
                 "repo": "rangeslider.js",
-                "stars": 2131,
+                "stars": 2132,
                 "topics": [
                   "javascript",
                   "jquery",
@@ -12459,7 +12459,7 @@
                     "open_issues": 185,
                     "owner": "nudeui",
                     "repo": "awesomplete",
-                    "stars": 6968,
+                    "stars": 6969,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:19:50.243Z"
@@ -12638,7 +12638,7 @@
                     "open_issues": 1094,
                     "owner": "fullcalendar",
                     "repo": "fullcalendar",
-                    "stars": 20799,
+                    "stars": 20803,
                     "topics": [
                       "calendar",
                       "event",
@@ -12663,7 +12663,7 @@
                     "open_issues": 208,
                     "owner": "nhn",
                     "repo": "tui.calendar",
-                    "stars": 12678,
+                    "stars": 12676,
                     "topics": [
                       "calendar",
                       "daily",
@@ -12695,7 +12695,7 @@
                     "open_issues": 886,
                     "owner": "uxsolutions",
                     "repo": "bootstrap-datepicker",
-                    "stars": 12626,
+                    "stars": 12625,
                     "topics": [
                       "bootstrap",
                       "bootstrap-datepicker",
@@ -12720,7 +12720,7 @@
                     "open_issues": 62,
                     "owner": "dangrossman",
                     "repo": "daterangepicker",
-                    "stars": 10972,
+                    "stars": 10970,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:19:50.243Z"
@@ -12741,7 +12741,7 @@
                     "open_issues": 321,
                     "owner": "Pikaday",
                     "repo": "Pikaday",
-                    "stars": 8061,
+                    "stars": 8060,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:19:50.243Z"
@@ -12762,7 +12762,7 @@
                     "open_issues": 317,
                     "owner": "amsul",
                     "repo": "pickadate.js",
-                    "stars": 7629,
+                    "stars": 7628,
                     "topics": [
                       "calendar",
                       "date",
@@ -12812,7 +12812,7 @@
                     "language": "TypeScript",
                     "license": "MIT",
                     "last_commit": "2026-11-25T22:16:05Z",
-                    "open_issues": 66,
+                    "open_issues": 69,
                     "owner": "schedule-x",
                     "repo": "schedule-x",
                     "stars": 2614,
@@ -12912,7 +12912,7 @@
                     "open_issues": 304,
                     "owner": "harvesthq",
                     "repo": "chosen",
-                    "stars": 21909,
+                    "stars": 21908,
                     "topics": [
                       "deprecated",
                       "not-maintained"
@@ -12995,7 +12995,7 @@
                     "open_issues": 117,
                     "owner": "enyo",
                     "repo": "dropzone",
-                    "stars": 18402,
+                    "stars": 18400,
                     "topics": [
                       "drag-and-drop",
                       "dropzone",
@@ -13022,7 +13022,7 @@
                     "open_issues": 149,
                     "owner": "pqina",
                     "repo": "filepond",
-                    "stars": 16392,
+                    "stars": 16395,
                     "topics": [
                       "drag-and-drop",
                       "file-upload",
@@ -13109,7 +13109,7 @@
                     "open_issues": 50,
                     "owner": "mailru",
                     "repo": "FileAPI",
-                    "stars": 3543,
+                    "stars": 3542,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:19:50.243Z"
@@ -13203,8 +13203,8 @@
                     "id": 114732,
                     "language": "JavaScript",
                     "license": "LGPL-2.1",
-                    "last_commit": "2026-11-28T20:35:59Z",
-                    "open_issues": 5,
+                    "last_commit": "2026-11-29T14:53:00Z",
+                    "open_issues": 6,
                     "owner": "jquery-form",
                     "repo": "form",
                     "stars": 5138,
@@ -13348,7 +13348,7 @@
                 "open_issues": 54,
                 "owner": "chinchang",
                 "repo": "hint.css",
-                "stars": 8413,
+                "stars": 8411,
                 "topics": [
                   "accessibility",
                   "bem",
@@ -13377,7 +13377,7 @@
                 "open_issues": 34,
                 "owner": "calebjacob",
                 "repo": "tooltipster",
-                "stars": 2731,
+                "stars": 2730,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -13398,7 +13398,7 @@
                 "open_issues": 28,
                 "owner": "paulkinzett",
                 "repo": "toolbar",
-                "stars": 2266,
+                "stars": 2265,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -13513,7 +13513,7 @@
                 "open_issues": 200,
                 "owner": "t4t5",
                 "repo": "sweetalert",
-                "stars": 22230,
+                "stars": 22229,
                 "topics": [
                   "alert",
                   "dialog",
@@ -13601,7 +13601,7 @@
                 "open_issues": 140,
                 "owner": "fancyapps",
                 "repo": "fancybox",
-                "stars": 7223,
+                "stars": 7222,
                 "topics": [
                   "fancybox",
                   "gallery",
@@ -13651,7 +13651,7 @@
                 "open_issues": 68,
                 "owner": "sachinchoolur",
                 "repo": "lightGallery",
-                "stars": 7065,
+                "stars": 7064,
                 "topics": [
                   "angular",
                   "angular-gallery",
@@ -13708,7 +13708,7 @@
                 "language": "JavaScript",
                 "license": "Apache-2.0",
                 "last_commit": "2019-04-07T20:15:00Z",
-                "open_issues": 107,
+                "open_issues": 106,
                 "owner": "jschr",
                 "repo": "bootstrap-modal",
                 "stars": 4949,
@@ -13979,7 +13979,7 @@
                 "open_issues": 136,
                 "owner": "alvarotrigo",
                 "repo": "fullPage.js",
-                "stars": 35347,
+                "stars": 35346,
                 "topics": [
                   "fullpage",
                   "fullscreen",
@@ -14013,7 +14013,7 @@
                 "open_issues": 262,
                 "owner": "Prinzhorn",
                 "repo": "skrollr",
-                "stars": 18382,
+                "stars": 18383,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -14034,7 +14034,7 @@
                 "open_issues": 11,
                 "owner": "wagerfield",
                 "repo": "parallax",
-                "stars": 16566,
+                "stars": 16567,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -14097,7 +14097,7 @@
                 "open_issues": 265,
                 "owner": "peachananr",
                 "repo": "onepage-scroll",
-                "stars": 9459,
+                "stars": 9458,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -14118,7 +14118,7 @@
                 "open_issues": 7,
                 "owner": "locomotivemtl",
                 "repo": "locomotive-scroll",
-                "stars": 8900,
+                "stars": 8901,
                 "topics": [
                   "in-view",
                   "javascript",
@@ -14169,7 +14169,7 @@
                 "open_issues": 77,
                 "owner": "dixonandmoe",
                 "repo": "rellax",
-                "stars": 7115,
+                "stars": 7116,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -14190,7 +14190,7 @@
                 "open_issues": 19,
                 "owner": "tholman",
                 "repo": "elevator.js",
-                "stars": 6634,
+                "stars": 6633,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -14232,7 +14232,7 @@
                 "open_issues": 14,
                 "owner": "hakimel",
                 "repo": "stroll.js",
-                "stars": 4330,
+                "stars": 4329,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -14406,7 +14406,7 @@
                 "open_issues": 72,
                 "owner": "Mango",
                 "repo": "slideout",
-                "stars": 7857,
+                "stars": 7856,
                 "topics": [
                   "menu-navigation",
                   "offcanvas",
@@ -14652,7 +14652,7 @@
                 "open_issues": 11,
                 "owner": "Guseyn",
                 "repo": "EHTML",
-                "stars": 313,
+                "stars": 312,
                 "topics": [
                   "html",
                   "html-elements",
@@ -14728,7 +14728,7 @@
                 "open_issues": 14,
                 "owner": "h5bp",
                 "repo": "html5-boilerplate",
-                "stars": 57704,
+                "stars": 57706,
                 "topics": [
                   "best-practices",
                   "css",
@@ -14754,10 +14754,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T17:20:09Z",
-                "open_issues": 874,
+                "open_issues": 873,
                 "owner": "wasp-lang",
                 "repo": "wasp",
-                "stars": 18813,
+                "stars": 18816,
                 "topics": [
                   "javascript",
                   "node",
@@ -14991,7 +14991,7 @@
                 "open_issues": 145,
                 "owner": "pchen66",
                 "repo": "panolens.js",
-                "stars": 2852,
+                "stars": 2851,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -15070,11 +15070,11 @@
                 "id": 3602123,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T21:03:09Z",
-                "open_issues": 45,
+                "last_commit": "2026-11-29T19:07:05Z",
+                "open_issues": 44,
                 "owner": "hammerjs",
                 "repo": "hammer.js",
-                "stars": 24317,
+                "stars": 24318,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -15095,7 +15095,7 @@
                 "open_issues": 161,
                 "owner": "bevacqua",
                 "repo": "dragula",
-                "stars": 22112,
+                "stars": 22111,
                 "topics": [
                   "component",
                   "drag-and-drop",
@@ -15148,11 +15148,11 @@
                 "id": 931135,
                 "language": "JavaScript",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-27T18:04:30Z",
+                "last_commit": "2026-11-29T12:22:03Z",
                 "open_issues": 209,
                 "owner": "Leaflet",
                 "repo": "Leaflet",
-                "stars": 46007,
+                "stars": 46006,
                 "topics": [
                   "javascript",
                   "leaflet",
@@ -15177,7 +15177,7 @@
                 "open_issues": 1700,
                 "owner": "CesiumGS",
                 "repo": "cesium",
-                "stars": 15993,
+                "stars": 15994,
                 "topics": [
                   "3d",
                   "3d-globe",
@@ -15226,10 +15226,10 @@
                 "language": "C",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T02:40:38Z",
-                "open_issues": 149,
+                "open_issues": 148,
                 "owner": "uber",
                 "repo": "h3",
-                "stars": 6773,
+                "stars": 6774,
                 "topics": [
                   "geospatial",
                   "h3",
@@ -15351,7 +15351,7 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T22:00:30Z",
-                "open_issues": 222,
+                "open_issues": 225,
                 "owner": "videojs",
                 "repo": "video.js",
                 "stars": 40266,
@@ -15390,7 +15390,7 @@
                 "open_issues": 451,
                 "owner": "bilibili",
                 "repo": "flv.js",
-                "stars": 23169,
+                "stars": 23170,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -15408,7 +15408,7 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-23T21:07:47Z",
-                "open_issues": 153,
+                "open_issues": 155,
                 "owner": "video-dev",
                 "repo": "hls.js",
                 "stars": 17072,
@@ -15482,7 +15482,7 @@
                 "open_issues": 2,
                 "owner": "clappr",
                 "repo": "clappr",
-                "stars": 7544,
+                "stars": 7546,
                 "topics": [
                   "clappr",
                   "dash",
@@ -15797,7 +15797,7 @@
                 "open_issues": 28,
                 "owner": "davatron5000",
                 "repo": "FitText.js",
-                "stars": 6697,
+                "stars": 6696,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -15997,7 +15997,7 @@
                 "open_issues": 97,
                 "owner": "animate-css",
                 "repo": "animate.css",
-                "stars": 83077,
+                "stars": 83083,
                 "topics": [
                   "animation",
                   "css",
@@ -16020,10 +16020,10 @@
                 "language": "JavaScript",
                 "license": null,
                 "last_commit": "2026-11-04T00:56:41Z",
-                "open_issues": 6,
+                "open_issues": 12,
                 "owner": "greensock",
                 "repo": "GSAP",
-                "stars": 31424,
+                "stars": 31500,
                 "topics": [
                   "animation",
                   "gsap",
@@ -16050,7 +16050,7 @@
                 "open_issues": 363,
                 "owner": "VincentGarreau",
                 "repo": "particles.js",
-                "stars": 30175,
+                "stars": 30173,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -16092,7 +16092,7 @@
                 "open_issues": 15,
                 "owner": "barbajs",
                 "repo": "barba",
-                "stars": 13016,
+                "stars": 13015,
                 "topics": [
                   "animation",
                   "barba",
@@ -16146,11 +16146,11 @@
                 "id": 238514517,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T11:50:06Z",
+                "last_commit": "2026-11-29T14:16:46Z",
                 "open_issues": 32,
                 "owner": "tsparticles",
                 "repo": "tsparticles",
-                "stars": 9135,
+                "stars": 9139,
                 "topics": [
                   "2d",
                   "angular",
@@ -16234,7 +16234,7 @@
                 "open_issues": 12,
                 "owner": "tictail",
                 "repo": "bounce.js",
-                "stars": 6142,
+                "stars": 6141,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -16255,7 +16255,7 @@
                 "open_issues": 35,
                 "owner": "visionmedia",
                 "repo": "move.js",
-                "stars": 4675,
+                "stars": 4674,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -16276,7 +16276,7 @@
                 "open_issues": 126,
                 "owner": "miguel-perez",
                 "repo": "smoothState.js",
-                "stars": 4352,
+                "stars": 4351,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -16297,7 +16297,7 @@
                 "open_issues": 68,
                 "owner": "jschr",
                 "repo": "textillate",
-                "stars": 3646,
+                "stars": 3645,
                 "topics": [
                   "css-animations",
                   "javascript",
@@ -16479,7 +16479,7 @@
                 "open_issues": 0,
                 "owner": "fengyuanchen",
                 "repo": "cropper",
-                "stars": 7662,
+                "stars": 7661,
                 "topics": [
                   "cropper",
                   "image-cropper",
@@ -16559,11 +16559,11 @@
                 "id": 24560307,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T22:07:39Z",
-                "open_issues": 743,
+                "last_commit": "2026-11-29T22:01:58Z",
+                "open_issues": 744,
                 "owner": "babel",
                 "repo": "babel",
-                "stars": 44074,
+                "stars": 44075,
                 "topics": [
                   "ast",
                   "babel",
@@ -16613,7 +16613,7 @@
                 "open_issues": 7,
                 "owner": "DrkSephy",
                 "repo": "es6-cheatsheet",
-                "stars": 13281,
+                "stars": 13280,
                 "topics": [
                   "cheatsheet",
                   "es6-javascript",
@@ -16683,11 +16683,11 @@
                 "id": 70107786,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T18:13:11Z",
+                "last_commit": "2026-11-29T20:02:30Z",
                 "open_issues": 4155,
                 "owner": "vercel",
                 "repo": "next.js",
-                "stars": 143752,
+                "stars": 143838,
                 "topics": [
                   "blog",
                   "browser",
@@ -16720,10 +16720,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T20:35:09Z",
-                "open_issues": 456,
+                "open_issues": 461,
                 "owner": "meta",
                 "repo": "docusaurus",
-                "stars": 66817,
+                "stars": 66819,
                 "topics": [
                   "documentation",
                   "hacktoberfest",
@@ -16747,11 +16747,11 @@
                 "id": 348060227,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T07:03:51Z",
-                "open_issues": 145,
+                "last_commit": "2026-11-29T15:07:16Z",
+                "open_issues": 149,
                 "owner": "withastro",
                 "repo": "astro",
-                "stars": 64289,
+                "stars": 64322,
                 "topics": [
                   "astro",
                   "blog",
@@ -16780,11 +16780,11 @@
                 "id": 71995937,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T15:03:16Z",
-                "open_issues": 476,
+                "last_commit": "2026-11-29T22:19:53Z",
+                "open_issues": 481,
                 "owner": "nuxt",
                 "repo": "nuxt",
-                "stars": 61130,
+                "stars": 61141,
                 "topics": [
                   "csr",
                   "framework",
@@ -16819,7 +16819,7 @@
                 "open_issues": 462,
                 "owner": "gatsbyjs",
                 "repo": "gatsby",
-                "stars": 55923,
+                "stars": 55920,
                 "topics": [
                   "blog",
                   "compiler",
@@ -16872,11 +16872,11 @@
                 "id": 293613333,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T18:33:02Z",
+                "last_commit": "2026-11-29T00:08:32Z",
                 "open_issues": 47,
                 "owner": "lumeland",
                 "repo": "lume",
-                "stars": 2285,
+                "stars": 2286,
                 "topics": [
                   "eta",
                   "jsx",
@@ -16917,7 +16917,7 @@
                 "open_issues": 19,
                 "owner": "openai",
                 "repo": "openai-node",
-                "stars": 11286,
+                "stars": 11288,
                 "topics": [
                   "nodejs",
                   "openai",
@@ -16938,11 +16938,11 @@
                 "id": 2471804,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T22:11:30Z",
+                "last_commit": "2026-11-29T22:10:30Z",
                 "open_issues": 51,
                 "owner": "stripe",
                 "repo": "stripe-node",
-                "stars": 4583,
+                "stars": 4585,
                 "topics": [
                   "stripe",
                   "stripe-sdk"
@@ -16990,11 +16990,11 @@
                 "id": 1362008961,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T21:40:23Z",
-                "open_issues": 4,
+                "last_commit": "2026-11-29T10:01:22Z",
+                "open_issues": 6,
                 "owner": "opencoredev",
                 "repo": "social-sdk",
-                "stars": 871,
+                "stars": 872,
                 "topics": [
                   "api-integration",
                   "atproto",
@@ -17087,10 +17087,10 @@
                 "language": "JavaScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-06-28T18:05:03Z",
-                "open_issues": 41,
+                "open_issues": 42,
                 "owner": "nextapps-de",
                 "repo": "flexsearch",
-                "stars": 13822,
+                "stars": 13823,
                 "topics": [
                   "elasticsearch",
                   "full-text-search",
@@ -17179,11 +17179,11 @@
                 "id": 192925833,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T22:20:17Z",
-                "open_issues": 2740,
+                "last_commit": "2026-11-29T06:03:43Z",
+                "open_issues": 2744,
                 "owner": "prisma",
                 "repo": "orm",
-                "stars": 47749,
+                "stars": 47810,
                 "topics": [
                   "cockroachdb",
                   "database",
@@ -17221,11 +17221,11 @@
                 "id": 52773157,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T12:05:53Z",
-                "open_issues": 778,
+                "last_commit": "2026-11-29T19:26:18Z",
+                "open_issues": 776,
                 "owner": "typeorm",
                 "repo": "typeorm",
-                "stars": 36683,
+                "stars": 36682,
                 "topics": [
                   "active-record",
                   "cockroachdb",
@@ -17261,7 +17261,7 @@
                 "open_issues": 2089,
                 "owner": "drizzle-team",
                 "repo": "drizzle-orm",
-                "stars": 36438,
+                "stars": 36455,
                 "topics": [
                   "bunjs",
                   "mysql",
@@ -17290,7 +17290,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-26T14:56:49Z",
-                "open_issues": 1124,
+                "open_issues": 1126,
                 "owner": "sequelize",
                 "repo": "sequelize",
                 "stars": 30351,
@@ -17330,7 +17330,7 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T14:00:36Z",
-                "open_issues": 210,
+                "open_issues": 212,
                 "owner": "Automattic",
                 "repo": "mongoose",
                 "stars": 27457,
@@ -17357,7 +17357,7 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-06-26T15:02:12Z",
-                "open_issues": 779,
+                "open_issues": 780,
                 "owner": "knex",
                 "repo": "knex",
                 "stars": 20333,
@@ -17384,11 +17384,11 @@
                 "id": 341139727,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T19:18:59Z",
-                "open_issues": 229,
+                "last_commit": "2026-11-29T22:05:00Z",
+                "open_issues": 228,
                 "owner": "kysely-org",
                 "repo": "kysely",
-                "stars": 14386,
+                "stars": 14389,
                 "topics": [
                   "browser",
                   "bun",
@@ -17420,8 +17420,8 @@
                 "id": 125342064,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T18:58:59Z",
-                "open_issues": 29,
+                "last_commit": "2026-11-29T20:49:47Z",
+                "open_issues": 24,
                 "owner": "mikro-orm",
                 "repo": "mikro-orm",
                 "stars": 9279,
@@ -17466,7 +17466,7 @@
                 "open_issues": 135,
                 "owner": "Vincit",
                 "repo": "objection.js",
-                "stars": 7334,
+                "stars": 7333,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -17483,11 +17483,11 @@
                 "id": 1427696883,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-28T21:57:53Z",
-                "open_issues": 36,
+                "last_commit": "2026-11-29T22:24:02Z",
+                "open_issues": 38,
                 "owner": "reylosql",
                 "repo": "reylo",
-                "stars": 1766,
+                "stars": 1773,
                 "topics": []
               },
               "first_seen": "2026-11-22T21:26:51.560Z"
@@ -17515,7 +17515,7 @@
                 "open_issues": 218,
                 "owner": "socketio",
                 "repo": "socket.io",
-                "stars": 63262,
+                "stars": 63265,
                 "topics": [
                   "javascript",
                   "nodejs",
@@ -17579,7 +17579,7 @@
                 "open_issues": 79,
                 "owner": "kaiban-ai",
                 "repo": "KaibanJS",
-                "stars": 1487,
+                "stars": 1488,
                 "topics": [
                   "agentic",
                   "agentic-framework",
@@ -17608,8 +17608,8 @@
                 "id": 1191384809,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-28T16:20:25Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-29T14:24:49Z",
+                "open_issues": 48,
                 "owner": "xberg-io",
                 "repo": "liter-llm",
                 "stars": 269,
@@ -17649,10 +17649,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-07-26T02:43:08Z",
-                "open_issues": 444,
+                "open_issues": 445,
                 "owner": "trekhleb",
                 "repo": "javascript-algorithms",
-                "stars": 196765,
+                "stars": 196769,
                 "topics": [
                   "algorithm",
                   "algorithms",
@@ -17682,7 +17682,7 @@
                 "open_issues": 31,
                 "owner": "fingerprintjs",
                 "repo": "fingerprintjs",
-                "stars": 28826,
+                "stars": 28832,
                 "topics": [
                   "audio-fingerprinting",
                   "browser",
@@ -17713,11 +17713,11 @@
                 "id": 151843254,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T22:05:20Z",
-                "open_issues": 460,
+                "last_commit": "2026-11-29T12:53:49Z",
+                "open_issues": 461,
                 "owner": "rrweb-io",
                 "repo": "rrweb",
-                "stars": 20514,
+                "stars": 20516,
                 "topics": [
                   "fullstory",
                   "hotjar",
@@ -17744,7 +17744,7 @@
                 "open_issues": 1,
                 "owner": "sindresorhus",
                 "repo": "ky",
-                "stars": 17225,
+                "stars": 17234,
                 "topics": [
                   "fetch",
                   "http-client",
@@ -17777,7 +17777,7 @@
                 "open_issues": 207,
                 "owner": "javve",
                 "repo": "list.js",
-                "stars": 11193,
+                "stars": 11191,
                 "topics": [
                   "easy-to-use",
                   "filters",
@@ -17807,7 +17807,7 @@
                 "open_issues": 1,
                 "owner": "scottjehl",
                 "repo": "picturefill",
-                "stars": 9774,
+                "stars": 9775,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -17824,7 +17824,7 @@
                 "id": 40705341,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T11:49:46Z",
+                "last_commit": "2026-11-29T20:30:42Z",
                 "open_issues": 443,
                 "owner": "surveyjs",
                 "repo": "survey-library",
@@ -17923,7 +17923,7 @@
                 "open_issues": 88,
                 "owner": "toddmotto",
                 "repo": "echo",
-                "stars": 3689,
+                "stars": 3688,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:19:50.243Z"
@@ -17944,7 +17944,7 @@
                 "open_issues": 34,
                 "owner": "bestiejs",
                 "repo": "platform.js",
-                "stars": 3237,
+                "stars": 3238,
                 "topics": [
                   "detection",
                   "platform",
@@ -18332,7 +18332,7 @@
             "open_issues": 2,
             "owner": "getify",
             "repo": "You-Dont-Know-JS",
-            "stars": 184843,
+            "stars": 184853,
             "topics": [
               "async",
               "book",
@@ -18367,7 +18367,7 @@
             "open_issues": 125,
             "owner": "ryanmcdermott",
             "repo": "clean-code-javascript",
-            "stars": 94683,
+            "stars": 94684,
             "topics": [
               "best-practices",
               "clean-architecture",
@@ -18396,7 +18396,7 @@
             "open_issues": 27,
             "owner": "getify",
             "repo": "Functional-Light-JS",
-            "stars": 16711,
+            "stars": 16712,
             "topics": [
               "book",
               "education",
@@ -18519,7 +18519,7 @@
             "open_issues": 103,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 544390,
+            "stars": 544944,
             "topics": [
               "awesome",
               "awesome-list",
@@ -18546,7 +18546,7 @@
             "open_issues": 48,
             "owner": "DopplerHQ",
             "repo": "awesome-interview-questions",
-            "stars": 85801,
+            "stars": 85819,
             "topics": [
               "android-interview-questions",
               "angularjs-interview-questions",
@@ -18579,10 +18579,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-09-04T01:13:20Z",
-            "open_issues": 51,
+            "open_issues": 52,
             "owner": "enaqx",
             "repo": "awesome-react",
-            "stars": 75428,
+            "stars": 75444,
             "topics": [
               "awesome",
               "awesome-list",
@@ -18614,7 +18614,7 @@
             "open_issues": 67,
             "owner": "bayandin",
             "repo": "awesome-awesomeness",
-            "stars": 33810,
+            "stars": 33814,
             "topics": []
           },
           "first_seen": "2026-08-29T00:19:50.243Z"
@@ -18635,7 +18635,7 @@
             "open_issues": 0,
             "owner": "bolshchikov",
             "repo": "js-must-watch",
-            "stars": 13658,
+            "stars": 13659,
             "topics": [
               "awesome",
               "awesome-list",
@@ -18663,7 +18663,7 @@
             "open_issues": 10,
             "owner": "jnv",
             "repo": "lists",
-            "stars": 11686,
+            "stars": 11688,
             "topics": [
               "awesome",
               "awesome-list",
@@ -18687,10 +18687,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-10-16T03:50:58Z",
-            "open_issues": 74,
+            "open_issues": 76,
             "owner": "davidsonfellipe",
             "repo": "awesome-wpo",
-            "stars": 9205,
+            "stars": 9206,
             "topics": [
               "awesome",
               "awesome-list",
@@ -18741,10 +18741,10 @@
             "language": "Shell",
             "license": null,
             "last_commit": "2026-07-16T16:17:42Z",
-            "open_issues": 100,
+            "open_issues": 101,
             "owner": "willianjusten",
             "repo": "awesome-svg",
-            "stars": 4665,
+            "stars": 4666,
             "topics": [
               "awesome-list",
               "svg"
@@ -18862,7 +18862,7 @@
             "open_issues": 28,
             "owner": "emijrp",
             "repo": "awesome-awesome",
-            "stars": 3256,
+            "stars": 3255,
             "topics": [
               "awesome",
               "awesome-list"
@@ -18907,7 +18907,7 @@
             "open_issues": 0,
             "owner": "petk",
             "repo": "awesome-jquery",
-            "stars": 981,
+            "stars": 982,
             "topics": [
               "awesome",
               "awesome-list",
@@ -19014,7 +19014,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:20:08.923Z",
+    "last_updated": "2026-11-29T22:25:14.565Z",
     "original_repository_info": {
       "archived": false,
       "description": "🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things.",
@@ -19026,7 +19026,7 @@
       "open_issues": 48,
       "owner": "sorrycc",
       "repo": "awesome-javascript",
-      "stars": 35035,
+      "stars": 35034,
       "topics": []
     },
     "original_repository_sha": "be7b28ad66802ebd2e3a54bcb73a5c5b14a53c23",
